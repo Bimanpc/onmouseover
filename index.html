@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="utf-8">
+    <title>Συμβάντα (Events)</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+        p {
+            padding: 15px;
+            border: 1px solid #333;
+            display: inline-block;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Δοκιμή Συμβάντων (Mouse Events)</h2>
+
+    <!-- Mouse Over -->
+    <p onmouseover="showMessage('Mouse Over: Γειά σας!')">
+        Πέρασε το ποντίκι από εδώ
+    </p>
+
+    <br><br>
+
+    <!-- Mouse Out -->
+    <p onmouseout="showMessage('Mouse Out: Γειά σας!')">
+        Βγάλε το ποντίκι από εδώ
+    </p>
+
+    <br><br>
+
+    <!-- Click -->
+    <p onclick="showMessage('Click: Γειά σας!')">
+        Κάνε κλικ εδώ
+    </p>
+
+    <script>
+        function showMessage(message) {
+            alert(message);
+        }
+    </script>
+
+</body>
+</html>
